@@ -1,0 +1,15 @@
+{
+    "channel_names": {
+        "0": "R",
+        "1": "G",
+        "2": "B"
+    },
+    "labels": {
+        "background": 0,
+        "SVC": 1,
+        "IVC": 2
+    },
+    "numTraining": 240,
+    "file_ending": ".png",
+    "name": "Dataset131_BVSeg"
+}
